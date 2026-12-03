@@ -2,8 +2,8 @@
 ! Description: Leon's malicious and advertisement websites DNS Blocklist
 ! Homepage: https://github.com/LeonCB/blacklist
 ! License: https://github.com/LeonCB/blacklist?tab=GPL-3.0-1-ov-file
-! Last modified: 2026-11-24 21:52:09 CET
-! Rules: 7927
+! Last modified: 2026-12-03 18:20:48 CET
+! Rules: 7935
 
 ||*000webhostapp.com^
 ||*126.com^
@@ -1299,6 +1299,7 @@
 ||brightroll-partners.tremorhub.com^
 ||brightworldbookclub.com^
 ||brilliantidian.win^
+||brinkelo.com^
 ||brogomerecnemarketing.com^
 ||broken2.cf^
 ||brokersrecruiting.top^
@@ -2918,6 +2919,7 @@
 ||flairsetter.nl^
 ||flashtalking.com.
 ||flaviobrito.com^
+||fleurismaastricht.com^
 ||flexbikes.nl^
 ||flinthillsbusinessconsulting.com^
 ||flipfield53.com^
@@ -3456,6 +3458,7 @@
 ||holidaypirates.com^
 ||hollandsekorting.store^
 ||hollandsemedici.com^
+||hollevo.com^
 ||hollykim.com^
 ||holycrossbyronbazar.ac.in^
 ||holzbillig.com^
@@ -4026,6 +4029,7 @@
 ||kmoskala.milleniumhost.pl^
 ||knkbuvq2.top^
 ||knusco.com^
+||knussa.com^
 ||koffie-outlet.com^
 ||koffiecompleet.com^
 ||koffiekans.nl^
@@ -5108,6 +5112,7 @@
 ||out.usbla.net^
 ||outbrain.com.edgekey.net^
 ||outbrainimg.com.edgekey.net^
+||outdoorhaven.nl^
 ||outfitsboutique.com^
 ||outl00koffice.netlify.com^
 ||outlawjapclub.com^
@@ -7428,6 +7433,7 @@
 ||vegasvikingsecurity.com^
 ||vehols.nl^
 ||veldageschaft.com^
+||velora-amsterdam.com^
 ||velorasboutique.com^
 ||velours24.nl^
 ||velur-nl.com^
@@ -7579,6 +7585,7 @@
 ||ware.ru^
 ||warenplein.nl^
 ||warmte24.nl^
+||warmtewereld.com^
 ||warmworden.com^
 ||warp.media.net^
 ||warrensvaleting.com^
@@ -7873,6 +7880,7 @@
 ||z7fradab.top^
 ||za-gmtdmp.mookie1.com^
 ||zaans.shop^
+||zachtella.com^
 ||zadig-et-voltaire-eu.shop^
 ||zagruz.dnset.com^
 ||zagruz.zyns.com^
