@@ -2,8 +2,8 @@
 ! Description: Leon's malicious and advertisement websites DNS Blocklist
 ! Homepage: https://github.com/LeonCB/blacklist
 ! License: https://github.com/LeonCB/blacklist?tab=GPL-3.0-1-ov-file
-! Last modified: 2026-12-03 18:20:48 CET
-! Rules: 7935
+! Last modified: 2026-12-29 11:54:44 CET
+! Rules: 7937
 
 ||*000webhostapp.com^
 ||*126.com^
@@ -102,6 +102,7 @@
 ||7svuq83t90.com^
 ||7vxlfstt.top^
 ||7wkfzsj7ss.com^
+||888casino.nl^
 ||88mscco.com^
 ||8br8gm2r15.com^
 ||8d6j7qp6pw.com^
@@ -950,6 +951,7 @@
 ||axmstw8mkn.com^
 ||ayberz-essentials.nl^
 ||ayzam.com^
+||ayzeze.com^
 ||azecra.com^
 ||azwancan.trafficmanager.net^
 ||azzd.co.kr^
@@ -1100,9 +1102,11 @@
 ||bestsnelkrediet.nl^
 ||besttasimacilik.com.tr^
 ||bet365.com^
+||bet365.nl^
 ||bet365dhw.com^
 ||beta.pterosol.com^
 ||betaresourcesltd.com^
+||betcity.nl^
 ||beterbedbe.com^
 ||beterbednl.com^
 ||betmgm.nl^
@@ -1137,6 +1141,7 @@
 ||bilimnetweb.com^
 ||bimformation.co.nz^
 ||bin5y4muil.execute-api.us-east-1.amazonaws.com^
+||bingoal.nl^
 ||bingxiong.vip^
 ||bioingentech.com^
 ||bioverlag-online.de^
@@ -1432,6 +1437,7 @@
 ||cashbeauty.com.br^
 ||cashhomebuyersgroup.com^
 ||casino.toto.nl^
+||casino777.nl^
 ||casira.de^
 ||casmp.adperfect.com^
 ||casonahartfordct.com^
@@ -2470,6 +2476,7 @@
 ||dream-camera.com^
 ||dream-cars-it.com^
 ||dreamcars4kids.autoshowsonline.com^
+||dreofannederland.com^
 ||drivegene.top^
 ||drpradeepupadhayaya.com.np^
 ||drumetulguard.com.ro^
@@ -2817,6 +2824,7 @@
 ||factoryonlineoffer.shop^
 ||factsfirstmedia.com^
 ||fae5ret.top^
+||fairplaycasino.nl^
 ||falconconsultants.com.pk^
 ||falconlamfinancial.com^
 ||fallforsanfrancisco.com^
@@ -3120,6 +3128,7 @@
 ||gevshop.com^
 ||gfbnr.com^
 ||gfxshop.nl^
+||ggpoker.nl^
 ||ghb.adtelligent.com^
 ||ghb1.adtelligent.com^
 ||ghb2.adtelligent.com^
@@ -3182,6 +3191,7 @@
 ||goldengardenparty.com^
 ||goldenhout.nl^
 ||goldentree.nl^
+||goldruncasino.com^
 ||golf-fine.com^
 ||goload.wecloud.io^
 ||goodsp.admicro.vn^
@@ -3303,6 +3313,7 @@
 ||hanoihub.vn^
 ||hanwagschoenenaanbieding.com^
 ||haraldweinbrecht.com^
+||hardrockcasino.nl^
 ||hardwrtion.net^
 ||hariompack.com^
 ||harmtoldsecretion.com^
@@ -3456,6 +3467,7 @@
 ||hokibolt.hu^
 ||holidaycustompools.com^
 ||holidaypirates.com^
+||hollandcasino.nl^
 ||hollandsekorting.store^
 ||hollandsemedici.com^
 ||hollevo.com^
@@ -3471,6 +3483,7 @@
 ||home-spice.store^
 ||homie-outlet.nl^
 ||homify.com.mx^
+||hommerson.nl^
 ||hondzakelijk.com^
 ||hoogstra-amsterdam.com^
 ||hook.integromat.com^
@@ -3821,6 +3834,7 @@
 ||j.microad.net^
 ||j2waycm.netmng.com^
 ||jackhansen.nl^
+||jacks.nl^
 ||jact.atdmt.com^
 ||jadserve.postrelease.com^
 ||jagobanglanews.com^
@@ -3955,6 +3969,7 @@
 ||kampyle.com^
 ||kandbmoldedproducts.com^
 ||kangendealer.us^
+||kansino.nl^
 ||karlo.com.ar^
 ||karnia.nl^
 ||karsselimasm.com^
@@ -4161,6 +4176,7 @@
 ||lena-moda.com^
 ||lengendryme.com^
 ||lenrickjaspersen.com^
+||leovegas.com^
 ||lesbrownspeaker.com^
 ||letsgetnoticed.io^
 ||leukkado.be^
@@ -4618,6 +4634,7 @@
 ||mid.rkdms.com^
 ||middo-paris.fr^
 ||middo.de^
+||middo.nl^
 ||middoe.com^
 ||midiaplural.com.br^
 ||midoweb.offerstrack.net^
@@ -4625,6 +4642,7 @@
 ||mijn-hummeltje.nl^
 ||mijn-woonkamer.com^
 ||mijnbrandhout.com^
+||mijndiershop.nl^
 ||mijnwinkel-24.com^
 ||milanostore.vn^
 ||miller-mode.nl^
@@ -5035,6 +5053,7 @@
 ||omuzgor.tj^
 ||onclickbazar.com^
 ||onderwegbaby.com^
+||onecasino.nl^
 ||onecollector.cloudapp.aria.akadns.net^
 ||onedrive.com.secure.login.ru.champteks.us^
 ||onedrivestoragedata231.dns-cloud.net^
@@ -5080,6 +5099,7 @@
 ||openrtb.cootlogix.com^
 ||opensharecount.com^
 ||openx.adhaven.com^
+||oplaadtopper.nl^
 ||ops-cdn.undertone.com^
 ||opt.ximad.com^
 ||optchk.ayads.co^
@@ -5983,6 +6003,7 @@
 ||schoongezicht.org^
 ||schoonproducts.com^
 ||scor-bankofamerica.com^
+||score.nl^
 ||scorecardresearch.com^
 ||scotts.co.place^
 ||scribe.logs.roku.com^
@@ -6981,6 +7002,7 @@
 ||thevogue.nl^
 ||thewintershops.com^
 ||theyogalinaproject.com^
+||thirty-eight.nl^
 ||thriftyformals.com^
 ||thuiswinkel-online.nl^
 ||thumbnail.smartnews-ads.com^
@@ -7245,6 +7267,7 @@
 ||undantagforlag.se^
 ||under30.eu^
 ||unhappysneakyconquest.com^
+||unibet.nl^
 ||uniconfrime3.cf^
 ||uniekcadeautje.nl^
 ||unified.adsafeprotected.com^
@@ -7367,6 +7390,8 @@
 ||van-leeuwen-mode.nl^
 ||van-leeuwenmode.com^
 ||vanbaolu.com^
+||vanbeckhovenutrecht.nl^
+||vanbeeckhovenutrecht.nl^
 ||vanbeekmode.com^
 ||vanburen-mode.nl^
 ||vandam-studio.nl^
@@ -7376,6 +7401,7 @@
 ||vandijk-mode.nl^
 ||vandijkoutlet.com^
 ||vandongenmode.com^
+||vanganzewinkelnatuursteen.com^
 ||vangils-mode.nl^
 ||vanguard.demdex.net^
 ||vanhalenmode.nl^
@@ -7420,6 +7446,7 @@
 ||vasylivka.lebrada.gov.ua^
 ||vayane.nl^
 ||vaziri.echobit.ir^
+||vbet.nl^
 ||vblaeyen.gq^
 ||vc.hotjar.io^
 ||vdapp.nend.net^
@@ -7754,31 +7781,6 @@
 ||wv.inner-active.mobi^
 ||wv76ecypi5.com^
 ||wvk12-my.sharepoint.com^
-||www.888casino.nl^
-||www.ayzeze.com^
-||www.bet365.nl^
-||www.betcity.nl^
-||www.bingoal.nl^
-||www.casino777.nl^
-||www.dreofannederland.com^
-||www.fairplaycasino.nl^
-||www.ggpoker.nl^
-||www.goldruncasino.com^
-||www.hardrockcasino.nl^
-||www.hollandcasino.nl^
-||www.hommerson.nl^
-||www.jacks.nl^
-||www.kansino.nl^
-||www.leovegas.com^
-||www.middo.nl^
-||www.onecasino.nl^
-||www.score.nl^
-||www.thirty-eight.nl^
-||www.unibet.nl^
-||www.vanbeckhovenutrecht.nl^
-||www.vanbeeckhovenutrecht.nl^
-||www.vanganzewinkelnatuursteen.com^
-||www.vbet.nl^
 ||www2.rarbggo.to^
 ||www38.comprafacilita.com^
 ||www54.nathanaeldan.pro^
