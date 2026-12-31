@@ -2,8 +2,8 @@
 ! Description: Leon's malicious and advertisement websites DNS Blocklist
 ! Homepage: https://github.com/LeonCB/blacklist
 ! License: https://github.com/LeonCB/blacklist?tab=GPL-3.0-1-ov-file
-! Last modified: 2026-12-29 11:54:44 CET
-! Rules: 7937
+! Last modified: 2027-01-01 00:18:35 CET
+! Rules: 7958
 
 ||*000webhostapp.com^
 ||*126.com^
@@ -501,6 +501,7 @@
 ||annabrickhousegrill.ru^
 ||annalarson.net^
 ||annemode.nl^
+||anneroosmode.nl^
 ||annhienco.com.vn^
 ||anodyneimaging.com^
 ||ansaydevelopment.com^
@@ -806,6 +807,7 @@
 ||arkaluminium.com^
 ||arleneshop.com^
 ||arm.c.appier.net^
+||armodini.nl^
 ||arominederland.com^
 ||aromiparfum.com^
 ||arrt-webshop.com^
@@ -1973,6 +1975,7 @@
 ||communicate.gimbal.com^
 ||community.service.signalr.net^
 ||communityservicecrawl.org^
+||comodos.nl^
 ||comoliberarhuawei.com^
 ||compass*.deliverimp.com^
 ||compass.adop.cc^
@@ -2157,6 +2160,7 @@
 ||customplus.top^
 ||customtraffic.impactradius.com^
 ||cuteparrots.com^
+||cutesion.com^
 ||cutiebedudies.nl^
 ||cuuhogiaothongbinhphuoc.com^
 ||cvassist.com.au^
@@ -2425,6 +2429,7 @@
 ||dnd-international.com^
 ||dnr51y6xj4.com^
 ||dobadongthap.vn^
+||dockcharger.com^
 ||docklandscosmeticclinic.com.au^
 ||docleaner-trk.com^
 ||docs.google.com^
@@ -3359,6 +3364,7 @@
 ||help.padipos.id^
 ||helpdesk-appleaccount-inc-verifyidonline-termination.gyldige.com^
 ||hemanl.shop^
+||hendriksenmeijer.nl^
 ||henk-brouwer.nl^
 ||herfst-aanbiedingen.nl^
 ||herralum.com.mx^
@@ -3500,6 +3506,8 @@
 ||hotelmontanus.com.br^
 ||hotflighttickets.com^
 ||hotladies-4you1.com^
+||houdelia.com^
+||houdeliaamsterdam.com^
 ||houstonroofingreplacement.com^
 ||houstonvinylservice.com^
 ||houtpelletsbrandhout.nl^
@@ -3895,6 +3903,7 @@
 ||josmodels.nl^
 ||jothipilesoft.com^
 ||jouwgezondheids.nl^
+||jouwlingerie.nl^
 ||jp-g2.gumgum.com^
 ||jp-lb.gumgum.com^
 ||jp-tags.mediaforge.com^
@@ -4037,6 +4046,7 @@
 ||kleine-wonders.nl^
 ||kleinedoelen.nl^
 ||kleineprijs.com^
+||klerenhuis.nl^
 ||kliniekmooy.com^
 ||klinische-apot.com^
 ||klkstrm.kargo.com^
@@ -4110,6 +4120,7 @@
 ||l1-1.anzu.io^
 ||l7r0sgc0.top^
 ||la-ix.com^
+||laarhoutmode.nl^
 ||labs-cdn.revcontent.com^
 ||lacerta.iad.appboy.com^
 ||ladyessential.nl^
@@ -4428,6 +4439,7 @@
 ||maisonartell.com^
 ||maisonlisboa.com^
 ||maisonreeve.com^
+||maisonroze.nl^
 ||maisons-amstelveen.nl^
 ||maisonsolenelyon.fr^
 ||maisonverlane.com^
@@ -4736,6 +4748,7 @@
 ||mondossa.nl^
 ||monicanoue.com^
 ||monitor.clickcease.com^
+||monsori.nl^
 ||montage-boutique.com^
 ||montavero.com^
 ||montessoribrasov.ro^
@@ -4959,6 +4972,7 @@
 ||norrez.com^
 ||norsfashion.nl^
 ||north35.com.br^
+||norvea.nl^
 ||norwii.com^
 ||notification.webengage.com^
 ||notify.bugsnag.appstore.a2z.com^
@@ -5468,6 +5482,7 @@
 ||prebid.s-onetag.com^
 ||prebid.technoratimedia.com^
 ||preferences.truste.com^
+||preistige.com^
 ||premium-mode.shop^
 ||premiumpelletsdirect.com^
 ||premiumsrv.aniview.com^
@@ -5931,6 +5946,7 @@
 ||sabiupd.compress.to^
 ||sac.ayads.co^
 ||sadc1.outbrain.org^
+||saehencn.com^
 ||safetyelro.com^
 ||saganagetaway.com^
 ||saktis.shop^
@@ -6407,6 +6423,8 @@
 ||sohui.top^
 ||solana-nl.com^
 ||solberg-home.nl^
+||soldius.com^
+||soldius.nl^
 ||solevi.nl^
 ||solide-kredi.com^
 ||solsfashion.com^
@@ -7242,6 +7260,7 @@
 ||uk-script.dotmetrics.net^
 ||uk.ads.justpremium.com^
 ||ukbusinessdaily.com^
+||ukkienest.com^
 ||ukphp.com^
 ||uks.b.prd.ags.trafficmanager.net^
 ||ulaanbaatar.club^
@@ -7417,6 +7436,7 @@
 ||vanmaassen-mode.nl^
 ||vanmeulenmode.nl^
 ||vanoevelenmode.com^
+||vanplek.com^
 ||vanrijn-mode.nl^
 ||vanrijnmode.nl^
 ||vanrosmalen-nijmegen.nl^
@@ -7931,6 +7951,7 @@
 ||zofiadabrowski.com^
 ||zofiastyl.com^
 ||zolana-nl.com^
+||zolesta.nl^
 ||zomerwolkje.nl^
 ||zonefound.com.cn^
 ||ztd.dds.microsoft.com^
